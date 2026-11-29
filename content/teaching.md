@@ -91,9 +91,9 @@ Below is an overview of my undergraduate and graduate teaching, together with
 
 ## Short courses and workshops     
 
-* *Reproducible research with Quarto and Git*            
+* *Quarto*            
 &#x20;  - <a href="https://www.unilu.ch/en/" target="_blank">University of Lucerne</a>, November 2026       
-
+&#x20;  - <a href="https://resulumit.com/syllabi/26autumn_qmd.pdf" target="_blank">Syllabus</a> | <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank">Slides</a> | <a href="https://github.com/resulumit/qmd_workshop" target="_blank">Materials</a>     
 <div style = "line-height: 50%;">
 &#x20;   <br>
 </div>
