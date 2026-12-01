@@ -1,0 +1,39 @@
+---
+date: 2026-11-30
+slug: qmd-workshop
+title: "Quarto workshop"
+output: html_document
+categories:
+        - teaching
+        - workshop
+        - rstats
+---
+
+---
+date: 2026-12-01
+slug: qmd-workshop
+title: "Quarto workshop"
+output: html_document
+categories:
+        - teaching
+        - workshop
+        - rstats
+---
+
+**Click <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank"><b>here</b></a> for the slides, and <a href="https://github.com/resulumit/qmd_workshop" target="_blank"><b>here</b></a> for all the workshop materials.**
+
+First R Markdown, and now Quarto, have been at the centre of my research workflow for some time. Quarto allows me to tidy and analyse data, create tables and figures, manage citations and references, and write up the results in one screen.
+
+And if, say, a regression table needs a new model, it often takes only a few lines of code and a click to reproduce the output --- be it a PDF, HTML, and/or a Word document.
+
+In March 2020, I organised a full-day workshop on R Markdown at <a href="https://www.campus-luzern.ch/" target="_blank">Campus Luzern</a>, to share my experience with researchers from the three universities in the Swiss Canton of Lucerne. Since then, I have taught and revised that workshop on several occasions.
+
+With Quarto succeeding R Markdown, I have now developed a new version of the workshop, which I taught over two days in November 2026.
+
+Entitled 'Writing Reproducible Research Papers with Quarto and Collaborating on Them with Git and GitHub', the workshop consists of ten parts, around 250 slides, and 52 exercises. It is based on re-creating a mock manuscript with Quarto, improving its reproducibility, and version-controlling it with Git and GitHub. The slides are designed for self-study as much as for the workshop.
+
+You can find all the workshop materials on <a href="https://github.com/resulumit/qmd_workshop" target="_blank">GitHub</a>. The slides are better viewed <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank">here on my website</a>.
+
+I would be happy to organise this workshop again. <a href="mailto:resul.umit@durham.ac.uk?subject=Quarto workshop">Let me know</a> if this might be possible at your institution.
+
+And if you like the sound of this course, you might also be interested in the other digital-skills courses that I teach. Have a look at the [teaching section](https://resulumit.com/teaching/) of my website.
