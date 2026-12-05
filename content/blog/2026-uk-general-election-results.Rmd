@@ -1,0 +1,42 @@
+---
+date: 2026-12-05
+slug: uk-general-election-results
+title: "UK general election results, 1832–2024"
+output: html_document
+categories:
+        - elections
+        - data
+        - UK
+---
+
+**Click <a href="https://doi.org/10.7910/DVN/S83HOA" target="_blank"><b>here</b></a> for the dataset, and <a href="https://resulumit.com/papers/umit2022_hoc_candidates.pdf" target="_blank"><b>here</b></a> for the documentation and codebook.**
+
+This dataset brings together candidate-level results for all 49 UK House of Commons general elections held between 1832 and 2024. Each row represents a candidate standing in a constituency at a general election.
+
+The data include information on candidates, parties, constituencies, votes, and vote shares, as well as election characteristics and geographical identifiers where available. They can be used to study British electoral politics across constituencies and over time.
+
+The results were originally compiled from several sources, including election records and House of Commons publications. I have since been checking them against published records, one election at a time, and continue to correct errors and improve the data.
+
+The <a href="https://resulumit.com/papers/umit2022_hoc_candidates.pdf" target="_blank">documentation and codebook</a> provides more information on the sources and variables, as well as the coverage and limitations of the data. Please have a look at it before using the dataset.
+
+If you spot an error, please <a href="mailto:resul.umit@durham.ac.uk">let me know</a>. It helps if you can include the `row_id` and, where possible, a source for the correction.
+
+Earlier versions of the dataset were published under the title "UK House of Commons Election Results at Constituency Level".
+
+### Citation
+
+Here is how the dataset can be cited:
+
+Umit, R. (2022). UK House of Commons Election Results at Candidate Level. Harvard Dataverse. https://doi.org/10.7910/DVN/S83HOA.
+
+And here is the BibLaTeX entry:
+
+```bibtex
+@dataset{umit2022elections,
+    title = {UK House of Commons Election Results at Candidate Level},
+    author = {Umit, Resul},
+    year = {2022},
+    publisher = {Harvard Dataverse},
+    doi = {10.7910/DVN/S83HOA}
+}
+```
