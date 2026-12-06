@@ -9,7 +9,7 @@ categories:
         - rstats
 ---
 
-**Click <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank"><b>here</b></a> for the slides, and <a href="https://github.com/resulumit/qmd_workshop" target="_blank"><b>here</b></a> for all the workshop materials.**
+**View the <a href="https://resulumit.com/teaching/qmd_workshop.html" target="_blank">slides</a> and access all the <a href="https://github.com/resulumit/qmd_workshop" target="_blank">workshop materials</a>.**
 
 First R Markdown, and now Quarto, have been at the centre of my research workflow for some time. Quarto allows me to tidy and analyse data, create tables and figures, manage citations and references, and write up the results in one screen.
 

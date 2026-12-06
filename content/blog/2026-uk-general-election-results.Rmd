@@ -9,7 +9,7 @@ categories:
         - UK
 ---
 
-**Click <a href="https://doi.org/10.7910/DVN/S83HOA" target="_blank"><b>here</b></a> for the dataset, and <a href="https://resulumit.com/papers/umit2022_hoc_candidates.pdf" target="_blank"><b>here</b></a> for the documentation and codebook.**
+**Download the <a href="https://doi.org/10.7910/DVN/S83HOA" target="_blank">dataset</a> and read the <a href="https://resulumit.com/papers/umit2022_hoc_candidates.pdf" target="_blank">documentation and codebook</a>.**
 
 This dataset brings together candidate-level results for all 49 UK House of Commons general elections held between 1832 and 2024. Each row represents a candidate standing in a constituency at a general election.
 

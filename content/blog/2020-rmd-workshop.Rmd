@@ -9,7 +9,7 @@ categories:
         - rstats
 ---
 
-**Click <a href="https://resulumit.com/teaching/rmd_workshop.html" target="_blank"><b>here</b></a> for the slides, and <a href="https://github.com/resulumit/rmd_workshop" target="_blank"><b>here</b></a> for all the workshop materials.**
+**View the <a href="https://resulumit.com/teaching/rmd_workshop.html" target="_blank">slides</a> and access all the <a href="https://github.com/resulumit/rmd_workshop" target="_blank">workshop materials</a>.**
 
 R Markdown has been at the centre of my research workflow for some time. It allows me to tidy and analyse data, create tables and figures, manage citations and references, and write up the results in one screen. 
 

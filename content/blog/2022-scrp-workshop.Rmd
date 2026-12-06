@@ -9,7 +9,7 @@ categories:
         - rstats
 ---
 
-**Click <a href="https://resulumit.com/teaching/scrp_workshop.html" target="_blank"><b>here</b></a> for the slides, and <a href="https://github.com/resulumit/scrp_workshop" target="_blank"><b>here</b></a> for all the course materials.**
+**View the <a href="https://resulumit.com/teaching/scrp_workshop.html" target="_blank">slides</a> and access all the <a href="https://github.com/resulumit/scrp_workshop" target="_blank">workshop materials</a>.**
 
 I recently organised a short course on web scraping in R, as part of a Master's Programme in Computational Social Science, at the <a href="https://www.unilu.ch/en" target="_blank">University of Lucerne</a>.
 
