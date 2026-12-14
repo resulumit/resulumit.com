@@ -7,8 +7,7 @@ I have compiled the following datasets, which are available on Harvard Dataverse
 
 ## Voting results
 
-- <a href="https://doi.org/10.7910/DVN/S83HOA" target="_blank">UK House of Commons election results at candidate level</a>
-
+- <a href="/blog/uk-general-election-results/">UK general election results dataset, 1832–2024</a> (<a href="https://doi.org/10.7910/DVN/S83HOA" target="_blank" rel="noopener">download</a>)
 - <a href="https://doi.org/10.7910/DVN/KN5Y7V" target="_blank">By-elections to the UK House of Commons</a>
  
 - <a href="https://doi.org/10.7910/DVN/S1M6SA" target="_blank">German Bundestag election results at constituency level</a>
