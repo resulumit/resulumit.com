@@ -96,8 +96,8 @@ url = "/data/"
 weight = 5
 
 [[menu.main]]
-name = "Software"
-url = "/software/"
+name = "Tools"
+url = "/tools/"
 weight = 6
 
 [[menu.main]]
