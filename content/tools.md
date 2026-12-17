@@ -4,6 +4,8 @@ title: "Tools for research and teaching"
 
 I build open tools that help researchers and students work with political data. They are free to use.
 
+<br>
+
 ## For research
 
 ### Political Science Journals
@@ -11,6 +13,8 @@ I build open tools that help researchers and students work with political data. 
 A Shiny app for finding political science journals that suit a manuscript. Search journals by scope, and filter them by publisher, metrics, article type, and length limit. The data come from the R package `psjournals`.
 
 [Open the app](https://resulumit.shinyapps.io/psjournals/) | [View the R package](https://github.com/resulumit/psjournals/) | [Get the dataset](https://doi.org/10.7910/DVN/UENCQA)
+
+<br>
 
 ## For teaching
 
