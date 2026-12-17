@@ -22,7 +22,7 @@ The <a href="https://resulumit.com/papers/umit2022_hoc_candidates.pdf" target="_
 
 If you spot an error, please <a href="mailto:resul.umit@durham.ac.uk">let me know</a>. It helps if you can include the `row_id` and, where possible, a source for the correction.
 
-Earlier versions of the dataset were published under the title "UK House of Commons Election Results at Constituency Level".
+Earlier versions of the dataset were published under the title "[UK House of Commons Election Results at Constituency Level](/blog/uk-house-of-commons-election-results-constituency-level/)".
 
 ### Citation
 
