@@ -1,18 +1,27 @@
 ---
-title: "Software I've built"
-draft: true
+title: "Software and teaching tools"
 ---
 
+## Political Science Journals
 
-## *psjournals*
-An R data package on political science journals, with article types being the unit of observation. It comes with an R Shiny app designed to filter the data, to facilitate exploring journals and their article types for manuscript submission.
+An app that filters data on political science journals — by [Resul Umit](https://resulumit.com/)
 
-- <a href="https://github.com/resulumit/psjournals/" target="_blank">R Package</a> | <a href="https://resulumit.shinyapps.io/psjournals/" target="_blank">Shiny App</a> | <a href="https://github.com/resulumit/psjournals/tree/master/data" target="_blank">Dataset</a>
+[Open the app](https://resulumit.shinyapps.io/psjournals/) · [psjournals R package](https://github.com/resulumit/psjournals/) · [Dataset](https://doi.org/10.7910/DVN/UENCQA)
 
-<br>
+## Political Participation in Europe
 
-## *LikeWise*
+A Shiny app for exploring how people take part in politics across 38 countries. It uses European Social Survey data to compare forms of participation over time, across countries, and among groups.
 
-A Shiny app that filters users' liked tweets.
+[Open the app](https://resulumit-participation.share.connect.posit.cloud/)
 
-- <a href="https://resulumit.shinyapps.io/likewise/" target="_blank">Shiny App</a>
+## Explore the relationship between development and democracy
+
+A Shiny app for examining how GDP per capita is associated with democracy. Choose a period, region, democracy index, and control variables, then explore the adjusted predictions and model summary. The app uses data from V-Dem and Knutsen et al. (2019).
+
+[Open the app](https://resulumit-dev-dem.share.connect.posit.cloud/)
+
+## Parliament of Luzland
+
+A fictional parliament website I built for my workshop on automated web scraping with R. Its made-up data on constituencies, legislators, and parliamentary documents give participants a site to practise on.
+
+[Visit the demonstration site](https://luzpar.netlify.app/) · [View the workshop slides](https://resulumit.com/teaching/scrp_workshop)

@@ -96,16 +96,21 @@ url = "/data/"
 weight = 5
 
 [[menu.main]]
-name = "Outreach"
-url = "/outreach/" 
+name = "Software"
+url = "/software/"
 weight = 6
+
+[[menu.main]]
+name = "Outreach"
+url = "/outreach/"
+weight = 7
 
 [[menu.main]]
 name = "Blog"
 url = "/blog/"
-weight = 7
+weight = 8
 
 [[menu.main]]
 name = "About"
 url = "/about/"
-weight = 8
+weight = 9
