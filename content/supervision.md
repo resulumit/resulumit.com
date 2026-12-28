@@ -7,9 +7,7 @@ supervise two PhD students and mentor another.
 
 I welcome inquiries from prospective students interested in electoral representation, 
 including voting behaviour and legislative politics, as well as energy and climate 
-politics. My methodological expertise includes causal inference, surveys, and text 
-analysis.
+politics.
 
-	
 If you would like to discuss potential research projects and supervision, 
 please [send me an email](mailto:resul.umit@durham.ac.uk). You can expect a prompt reply.
