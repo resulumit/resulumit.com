@@ -32,9 +32,9 @@ plot <- ggplot(data = mtcars, aes(x = wt, y = mpg, color = factor(cyl))) +
 ggplotly(plot)
 ```
 
-This approach works perfectly but involves creating an intermediate object, which might not be ideal for those who prefer piping for cleaner code.
+There is nothing wrong with this approach, but it does require creating an intermediate object. A pipe would avoid that.
 
-To pipe a `ggplot2` plot directly into `ggplotly()`, you need to wrap the `ggplot2` code block in curly braces `{}`. This tells R to evaluate the entire block as a single expression before passing it along the pipe.
+To pipe a `ggplot2` plot directly into `ggplotly()`, you need to wrap the `ggplot2` code block in curly braces `{}`. This allows R to evaluate the code block together before piping the result to `ggplotly()`.
 
 ```{r, out.width = "100%", fig.align='center'}
 
