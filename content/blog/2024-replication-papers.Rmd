@@ -39,6 +39,8 @@ df <- import("data/psjournals_source_forwebsite.xlsx") |>
 
 At least seven political science journals have a dedicated article category for replication studies. They accept replications of articles published in their own journal or in other relevant outlets. The table below lists these journals, although others may also accept replication studies under different article categories, such as [Research Notes](https://resulumit.com/blog/polisci-research-notes/).
 
+The information is drawn from my [Political Science Journals app](https://resulumit.shinyapps.io/psjournals/), which also covers other article types.
+
 ```{r, table}
 df |>  arrange(desc(h5_index), journal) |>
         # add footnotes
@@ -50,5 +52,3 @@ df |>  arrange(desc(h5_index), journal) |>
 
 ```
 
-
-The information is drawn from my [Political Science Journals app](https://resulumit.shinyapps.io/psjournals/), which also covers other article types.
