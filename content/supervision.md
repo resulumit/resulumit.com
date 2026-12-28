@@ -10,6 +10,6 @@ including voting behaviour and legislative politics, as well as energy and clima
 politics. My methodological expertise includes causal inference, surveys, and text 
 analysis.
 
-If you would like to discuss potential research projects and supervision opportunities, 
-please do [reach out via email](mailto:resul.umit@durham.ac.uk). You can expect a 
-prompt reply.
+	
+If you would like to discuss potential research projects and supervision, 
+please [send me an email](mailto:resul.umit@durham.ac.uk). You can expect a prompt reply.
