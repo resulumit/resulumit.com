@@ -37,7 +37,9 @@ df <- import("data/psjournals_source_forwebsite.xlsx") |>
         
 ```
 
-The table below lists `r length(unique(df$journal))` political science journals that explicitly publish review articles. These take different forms, including literature reviews, state-of-the-field reviews, and review essays. The information is drawn from my [Political Science Journals app](https://resulumit.shinyapps.io/psjournals/), which also covers other article types.
+The table below lists `r length(unique(df$journal))` political science journals that explicitly publish review articles. These take different forms, including literature reviews, state-of-the-field reviews, and review essays. 
+
+The information in the table is drawn from my [Political Science Journals app](https://resulumit.shinyapps.io/psjournals/), which also covers other article types.
 
 ```{r, table}
 df |>  arrange(desc(h5_index), journal) |>
